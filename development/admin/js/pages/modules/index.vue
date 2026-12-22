@@ -67,6 +67,20 @@
 					</div>
 				</template>
 			</EvoModule>
+			<!-- SMARTCRAWL -->
+			<EvoModule
+				v-model="settings.modules"
+				value="smartcrawl"
+				category="Search Engine Optimisation"
+				route="modules.smartcrawl"
+			>
+				<template #logo>
+					<div class="flex items-center gap-4 my-2">
+						<SmartCrawlLogo class="h-12" />
+						<h2 class="font-bold text-2xl">SmartCrawl</h2>
+					</div>
+				</template>
+			</EvoModule>
 			<!-- WEBP EXPRESS -->
 			<EvoModule v-model="settings.modules" value="webp-express" category="Images" route="modules.webp-express">
 				<template #logo>
@@ -110,6 +124,7 @@ import AcfLogo from "components/AcfLogo.vue";
 import WooCommerceLogo from "components/WooCommerceLogo.vue";
 import NinjaFormsLogo from "../../../images/ninja-forms-red.png?url";
 import WebPExpressLogo from "components/WebPExpressLogo.vue";
+import SmartCrawlLogo from "components/SmartCrawlLogo.vue";
 import { mdiConnection } from "@mdi/js";
 import { useSettings } from "composables/useSettings";
 import EvoModule from "components/Module.vue";

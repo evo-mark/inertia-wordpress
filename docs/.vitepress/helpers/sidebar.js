@@ -62,6 +62,10 @@ export const sidebar = [
 				link: "/modules/contact-form-7",
 			},
 			{
+				text: "SmartCrawl",
+				link: "/modules/smartcrawl",
+			},
+			{
 				text: "The SEO Framework",
 				link: "/modules/the-seo-framework",
 			},

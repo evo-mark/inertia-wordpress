@@ -1,0 +1,1 @@
+- **Feature**: New module for SmartCrawl (free and Pro editions), sharing the SEO title, links, meta tags and JSON schema as `$page.props.seo`, with helper components for all frameworks and a settings page in the admin panel

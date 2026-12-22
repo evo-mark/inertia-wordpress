@@ -1,6 +1,7 @@
 import AdvancedCustomFields from "../pages/modules/AdvancedCustomFields.vue";
 import ContactForm7 from "../pages/modules/ContactForm7.vue";
 import NinjaForms from "../pages/modules/NinjaForms.vue";
+import SmartCrawl from "../pages/modules/SmartCrawl.vue";
 import TheSeoFramework from "../pages/modules/TheSeoFramework.vue";
 import WooCommerce from "../pages/modules/WooCommerce.vue";
 import SettingsPage from "../pages/Settings.vue";
@@ -72,6 +73,14 @@ export default [
 			title: "Modules: The SEO Framework",
 		},
 		name: "modules.seo-framework",
+	},
+	{
+		path: "/modules/smartcrawl",
+		component: SmartCrawl,
+		meta: {
+			title: "Modules: SmartCrawl",
+		},
+		name: "modules.smartcrawl",
 	},
 	{
 		path: "/modules/woocommerce",
