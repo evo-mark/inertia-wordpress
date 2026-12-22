@@ -8,6 +8,7 @@ use EvoMark\InertiaWordpress\Container;
 use EvoMark\InertiaWordpress\Helpers\HookActions;
 use EvoMark\InertiaWordpress\Modules\AdvancedCustomFields\Module as AdvancedCustomFieldsModule;
 use EvoMark\InertiaWordpress\Modules\ContactForm7\Module as ContactForm7Module;
+use EvoMark\InertiaWordpress\Modules\Meilisearch\Module as MeilisearchModule;
 use EvoMark\InertiaWordpress\Modules\NinjaForms\Module as NinjaFormsModule;
 use EvoMark\InertiaWordpress\Modules\SmartCrawl\Module as SmartCrawlModule;
 use EvoMark\InertiaWordpress\Modules\TheSeoFramework\Module as TheSeoFrameworkModule;
@@ -32,6 +33,7 @@ class ModuleSetup
         Inertia::addModule(WebPExpressModule::class);
         Inertia::addModule(TheSeoFrameworkModule::class);
         Inertia::addModule(SmartCrawlModule::class);
+        Inertia::addModule(MeilisearchModule::class);
         Inertia::addModule(WooCommerceModule::class);
 
 

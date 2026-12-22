@@ -25,4 +25,5 @@ class HookFilters
     public const ACF_SHARE = "inertia_modules_acf_share";
     public const ACF_POST_FIELDS = "inertia_modules_acf_post_fields";
     public const ACF_OPTIONS_PAGES = "inertia_modules_acf_options_pages";
+    public const MEILISEARCH_CURRENT = "inertia_modules_meilisearch_current";
 }

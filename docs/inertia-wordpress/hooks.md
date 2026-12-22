@@ -165,6 +165,18 @@ Filter the [Guzzle request options](https://docs.guzzlephp.org/en/stable/request
 | -------- | -------- | --------------------------------------------------------------- |
 | $data    | stdClass | Modify the ACF fields associated with any defined options pages |
 
+##### WP Meilisearch
+
+> MEILISEARCH_CURRENT
+
+**string name**: inertia_modules_meilisearch_current
+
+| Arg Name | Type        | Description                                                                            |
+| -------- | ----------- | -------------------------------------------------------------------------------------- |
+| $current | array\|null | The `type`, `index` and `filter` for the page being viewed, or null if there isn't one |
+| $indexes | array       | The index name for each indexed post type                                              |
+| $queried | mixed       | The queried object (`get_queried_object()`)                                            |
+
 ## Feedback
 
 If there's a hook you'd like added to the plugin, feel free to leave a feature request on our [GitHub Issues page](https://github.com/evo-mark/inertia-wordpress/issues).

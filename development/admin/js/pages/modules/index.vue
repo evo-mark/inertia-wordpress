@@ -81,6 +81,19 @@
 					</div>
 				</template>
 			</EvoModule>
+			<!-- MEILISEARCH -->
+			<EvoModule v-model="settings.modules" value="meilisearch" category="Search" route="modules.meilisearch">
+				<template #logo>
+					<div class="flex items-center gap-4 my-2">
+						<img
+							src="https://raw.githubusercontent.com/meilisearch/meilisearch/main/assets/logo.svg"
+							alt=""
+							class="h-12"
+						/>
+						<h2 class="font-bold text-2xl">WP Meilisearch</h2>
+					</div>
+				</template>
+			</EvoModule>
 			<!-- WEBP EXPRESS -->
 			<EvoModule v-model="settings.modules" value="webp-express" category="Images" route="modules.webp-express">
 				<template #logo>

@@ -1,5 +1,6 @@
 import AdvancedCustomFields from "../pages/modules/AdvancedCustomFields.vue";
 import ContactForm7 from "../pages/modules/ContactForm7.vue";
+import Meilisearch from "../pages/modules/Meilisearch.vue";
 import NinjaForms from "../pages/modules/NinjaForms.vue";
 import SmartCrawl from "../pages/modules/SmartCrawl.vue";
 import TheSeoFramework from "../pages/modules/TheSeoFramework.vue";
@@ -73,6 +74,14 @@ export default [
 			title: "Modules: The SEO Framework",
 		},
 		name: "modules.seo-framework",
+	},
+	{
+		path: "/modules/meilisearch",
+		component: Meilisearch,
+		meta: {
+			title: "Modules: WP Meilisearch",
+		},
+		name: "modules.meilisearch",
 	},
 	{
 		path: "/modules/smartcrawl",

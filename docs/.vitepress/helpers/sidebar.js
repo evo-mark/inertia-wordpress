@@ -62,6 +62,10 @@ export const sidebar = [
 				link: "/modules/contact-form-7",
 			},
 			{
+				text: "WP Meilisearch",
+				link: "/modules/meilisearch",
+			},
+			{
 				text: "SmartCrawl",
 				link: "/modules/smartcrawl",
 			},
