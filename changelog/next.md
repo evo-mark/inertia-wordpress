@@ -1,4 +1,0 @@
-- **Feature**: New module for WP Meilisearch, sharing the server URL, search key and index names as `$page.props.meilisearch`, along with the index and category filter for the archive being viewed
-- **Feature**: `useMeilisearch` helper composable for all frameworks
-- **Feature**: WP Meilisearch status panel in the admin, checking the connection, the search key's permissions and each index's document count
-- **Feature**: New `inertia_modules_meilisearch_current` hook
